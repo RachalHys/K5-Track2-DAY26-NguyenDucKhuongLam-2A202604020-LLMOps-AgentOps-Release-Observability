@@ -1,3 +1,4 @@
+$ python src/run.py gate --baseline submission/reports/eval-v1-417e8368.json --candidate submission/reports/eval-v1-temp-1d133cb0.json
 
 GATE (gate-v1): FAIL
   [OK ] json_valid_rate          1.0000 >= 0.95

@@ -18,6 +18,15 @@
       "commit_message": "Làm rõ quy tắc priority và escalate cho ticket khẩn cấp",
       "created_at": "2026-12-12T16:35:27+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:6b9e13cab8a10d26",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-pro",
+      "commit_message": "Nâng model để tăng chất lượng phân loại",
+      "created_at": "2026-12-12T16:39:03+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T16:35:32+00:00",
       "reason": "rel-6748de0d11: gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T16:39:11+00:00",
+      "reason": "rel-5bc5f66415: Ưu tiên xử lý ticket quan trọng trong tình huống khẩn cấp; chấp nhận tăng tài nguyên tạm thời và sẵn sàng rollback (INC-2601)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T16:39:15+00:00",
+      "reason": "rollback: Hotfix vượt giới hạn latency và cost; khôi phục v2 đã qua gate (INC-2601)"
     }
   ]
 }
