@@ -1,0 +1,4 @@
+Trace: afb4401f22c1b5e56da8d5930c2893bc
+Name: hello-agent-request
+Tags: google-adk, cookbook
+Metadata: example = named-trace
